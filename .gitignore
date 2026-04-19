@@ -29,7 +29,6 @@ Thumbs.db
 
 # Project-generated outputs
 captures/
-gifs/
 portfolio_simulation.gif
 best_dna.json
 training_summary.json
